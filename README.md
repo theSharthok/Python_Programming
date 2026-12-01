@@ -15,7 +15,7 @@ The purpose of this repository is to strengthen my Python foundation and explore
 - List and Tuples
 - Loops
 - Functions and OOP
-- Exception Handling
+- Exception Handling and Regular Expressions
 
 ### 📂 CSV File Handling
 - Reading and Writing CSV Files
